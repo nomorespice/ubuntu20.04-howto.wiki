@@ -36,5 +36,5 @@ EOT
 
 chmod 600 /etc/wireguard/{privatekey,wg0.conf}
 
-systemctl enable wg-quick@wg0
+systemctl start wg-quick@wg0
 ```
