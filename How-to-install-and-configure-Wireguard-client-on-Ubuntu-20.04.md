@@ -1,4 +1,4 @@
-WireGuard is a free and open-source software application and communication protocol that implements virtual private network (VPN) techniques to create secure point-to-point connections in routed or bridged configurations. This procedure will guide you through the installation and configuration on a Red Hat Enterprise Linux 8 server.
+WireGuard is a free and open-source software application and communication protocol that implements virtual private network (VPN) techniques to create secure point-to-point connections in routed or bridged configurations. This procedure will guide you through the installation and configuration.
 
 > This document assumes that:
 > - you installed the Ubuntu 20.04 Operating System
