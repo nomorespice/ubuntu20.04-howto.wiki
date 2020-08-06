@@ -2,6 +2,7 @@ WireGuard is a free and open-source software application and communication proto
 
 > This document assumes that:
 > - you installed the Ubuntu 20.04 Operating System
+> - you installed the Wireguard server on RHEL 8 according to [How to install and configure Wireguard on RHEL 8](https://github.com/nomorespice/rhel8-howto/wiki/How-to-install-and-configure-Wireguard-on-RHEL-8)
 > - you are performing these tasks as root
 > - you are performing these tasks in order, as some tasks require others to be completed first
 
