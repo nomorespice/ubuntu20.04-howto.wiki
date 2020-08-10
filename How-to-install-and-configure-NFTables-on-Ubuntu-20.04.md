@@ -78,4 +78,6 @@ systemctl --now enable nftables.service
 EOT
 
 systemctl restart rsyslog
+
+/bin/sed -i "/messages/ i \/var\/log\/nftables" /etc/logrotate.d/rsyslog
 ```
