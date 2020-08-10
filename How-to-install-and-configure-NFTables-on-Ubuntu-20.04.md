@@ -79,5 +79,5 @@ EOT
 
 systemctl restart rsyslog
 
-/bin/sed -i "/messages/ i \/var\/log\/nftables" /etc/logrotate.d/rsyslog
+/bin/sed -i "/messages/ a \/var\/log\/nftables" /etc/logrotate.d/rsyslog
 ```
