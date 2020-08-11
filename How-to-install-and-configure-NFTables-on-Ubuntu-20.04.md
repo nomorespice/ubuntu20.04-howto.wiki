@@ -25,7 +25,7 @@ mkdir /script
 NFT=/usr/sbin/nft
 #
 # File/Directory Variables
-NFTCONF=/etc/sysconfig/nftables.conf
+NFTCONF=/etc/nftables.conf
 #
 # Flush all firewall chains
 $NFT flush ruleset
