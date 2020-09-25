@@ -39,6 +39,7 @@ $NFT add rule inet filter INPUT ct state related,established accept
 $NFT add rule inet filter INPUT ct state invalid drop
 $NFT add rule inet filter INPUT iif lo accept
 $NFT add rule inet filter INPUT iif lo ip6 saddr ::1 accept
+$NFT add rule inet filter INPUT ip6 nexthdr icmpv6 icmpv6 type { nd-neighbor-advert, nd-neighbor-solicit } ip6 hoplimit 255 accept
 $NFT add rule inet filter INPUT meta l4proto ipv6-icmp ip6 saddr fe80::/10 accept
 $NFT add rule inet filter INPUT fib daddr type { broadcast, multicast } drop
 $NFT add rule inet filter INPUT ip6 daddr ff02::1 drop
