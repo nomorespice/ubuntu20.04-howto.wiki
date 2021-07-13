@@ -70,7 +70,8 @@ systemctl --now enable nftables.service
 
 ```bash
 /bin/touch /var/log/nftables
-/bin/chmod 600 /var/log/nftables
+/bin/chmod 664 /var/log/nftables
+/bin/chown syslog:adm /var/log/nftables
 /bin/cat << EOT >/etc/rsyslog.d/10-nftables.conf
 :msg, contains, "NFTABLE" -/var/log/nftables
 & stop
